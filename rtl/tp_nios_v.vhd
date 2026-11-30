@@ -1,5 +1,7 @@
 library ieee;
 use ieee.std_logic_1164.all;
+library nios;
+use nios.nios;
 
 entity tp_nios_v is
     port (
