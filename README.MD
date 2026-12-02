@@ -42,7 +42,7 @@ Le TP se déroule en trois grandes étapes :
 2. **Chenillard** : pilotage des 10 LED de la carte depuis le code C via le PIO.
 3. **Petit projet — écran magique** : intégration du projet de télécran réalisé en TP mineur, lecture de l'accéléromètre ADXL345 via I²C, et effacement automatique de l'écran quand la carte est retournée.
 
-> ⚠️ La suite du TP n'a pas pu être terminée en hardware à cause d'un problème de licence Quartus (voir [§2.4](#24-licence-quartus-expirée--fin-prématurée-du-tp)). Ce compte rendu documente donc tous les problèmes rencontrés, le code prévu pour le chenillard, et l'algorithme prévu pour l'écran magique.
+> ⚠️ La suite du TP n'a pas pu être terminée en hardware à cause d'un problème de licence Quartus (voir [2.4](#24-licence-quartus-expirée--fin-prématurée-du-tp)). Ce compte rendu documente donc tous les problèmes rencontrés, le code prévu pour le chenillard, et l'algorithme prévu pour l'écran magique.
 
 ---
 
