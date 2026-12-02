@@ -437,7 +437,7 @@ Le TP a permis :
 
 **Ce qui a été validé sur carte :** Hello, world! via `juart-terminal`.
 
-**Ce qui n'a pas pu être testé sur carte :** chenillard et écran magique, à cause de l'expiration de la **licence Quartus 30 jours** en milieu de TP. La procédure de génération de licence est documentée dans le sujet (<https://github.com/lfiack/ENSEA_2A_FPGA_Public/blob/main/majeure/3-tp/get_licence.md>) et reste à appliquer pour terminer la validation.
+**Ce qui n'a pas pu être testé sur carte :** chenillard et écran magique, à cause de l'expiration de la **licence Quartus 30 jours** en milieu de TP. La procédure de génération de licence est documentée dans le sujet (<https://github.com/lfiack/ENSEA_2A_FPGA_Public/blob/main/majeure/3-tp/get_licence.md>) mais cela n'a pas bien marché pour nous.
 
 **Leçons retenues :**
 
