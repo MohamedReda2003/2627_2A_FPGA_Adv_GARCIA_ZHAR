@@ -129,9 +129,9 @@ begin
 end architecture rtl;
 ```
 
-### 2.3 Problème du binôme — Quartus bloqué à la racine du projet
+### 2.3 Nouveau Problème: Quartus bloqué à la racine du projet
 
-Un problème distinct est apparu sur le poste du binôme : **Quartus ne « voyait » que la racine du dossier de projet**, c'est-à-dire le dossier qui contenait le `.qpf`. Tout fichier placé en dehors de ce dossier était invisible à Quartus, ce qui rendait impossible l'ajout du `.qip` situé dans `../sopc/nios/synthesis/` (chemin relatif sortant du dossier `synt/`).
+Un problème distinct est apparu sur un de nos postes : **Quartus ne « voyait » que la racine du dossier de projet**, c'est-à-dire le dossier qui contenait le `.qpf`. Tout fichier placé en dehors de ce dossier était invisible à Quartus, ce qui rendait impossible l'ajout du `.qip` situé dans `../sopc/nios/synthesis/` (chemin relatif sortant du dossier `synt/`).
 
 **Tentatives infructueuses :**
 
