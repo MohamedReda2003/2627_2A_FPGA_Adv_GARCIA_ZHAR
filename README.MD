@@ -439,12 +439,7 @@ Le TP a permis :
 
 **Ce qui n'a pas pu être testé sur carte :** chenillard et écran magique, à cause de l'expiration de la **licence Quartus 30 jours** en milieu de TP. La procédure de génération de licence est documentée dans le sujet (<https://github.com/lfiack/ENSEA_2A_FPGA_Public/blob/main/majeure/3-tp/get_licence.md>) mais cela n'a pas bien marché pour nous.
 
-**Leçons retenues :**
 
-1. Toujours **Generate HDL** dans Platform Designer avant de fermer — et **accepter la popup** quand on ajoute un `.qip` dans Quartus.
-2. En VHDL, une **instanciation** se fait **entre `begin` et `end architecture`**, jamais en dehors.
-3. Vérifier la **licence Quartus** au démarrage d'un TP : une version d'évaluation 30 jours peut expirer à tout moment.
-4. En cas de blocage d'accès fichiers dans Quartus, **relocaliser** les dossiers plutôt que de chercher un problème de droits POSIX — c'est souvent un phénomène de sandboxing logiciel.
 
 ---
 
