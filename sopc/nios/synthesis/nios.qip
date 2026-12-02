@@ -2,7 +2,7 @@ set_global_assignment -entity "nios" -library "nios" -name IP_TOOL_NAME "Qsys"
 set_global_assignment -entity "nios" -library "nios" -name IP_TOOL_VERSION "24.1"
 set_global_assignment -entity "nios" -library "nios" -name IP_TOOL_ENV "Qsys"
 set_global_assignment -library "nios" -name SOPCINFO_FILE [file join $::quartus(qip_path) "../../nios.sopcinfo"]
-set_global_assignment -entity "nios" -library "nios" -name SLD_INFO "QSYS_NAME nios HAS_SOPCINFO 1 GENERATION_ID 1796027132"
+set_global_assignment -entity "nios" -library "nios" -name SLD_INFO "QSYS_NAME nios HAS_SOPCINFO 1 GENERATION_ID 1796224364"
 set_global_assignment -library "nios" -name MISC_FILE [file join $::quartus(qip_path) "../nios.cmp"]
 set_global_assignment -library "nios" -name SLD_FILE [file join $::quartus(qip_path) "nios.regmap"]
 set_global_assignment -library "nios" -name SLD_FILE [file join $::quartus(qip_path) "nios.debuginfo"]
@@ -16,9 +16,9 @@ set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_DISPLAY_
 set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_REPORT_HIERARCHY "On"
 set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_INTERNAL "Off"
 set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_VERSION "MS4w"
-set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19HRU5FUkFUSU9OX0lE::MTc5NjAyNzEzMg==::QXV0byBHRU5FUkFUSU9OX0lE"
+set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19HRU5FUkFUSU9OX0lE::MTc5NjIyNDM2NA==::QXV0byBHRU5FUkFUSU9OX0lE"
 set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0VfRkFNSUxZ::Q3ljbG9uZSBW::QXV0byBERVZJQ0VfRkFNSUxZ"
-set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0U=::NUNFQkEyRjE3QTc=::QXV0byBERVZJQ0U="
+set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0U=::NUNTRUJBNlUyM0k3::QXV0byBERVZJQ0U="
 set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0VfU1BFRURHUkFERQ==::Nw==::QXV0byBERVZJQ0VfU1BFRURHUkFERQ=="
 set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19DTEtfQ0xPQ0tfUkFURQ==::LTE=::QXV0byBDTE9DS19SQVRF"
 set_global_assignment -entity "nios" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19DTEtfQ0xPQ0tfRE9NQUlO::LTE=::QXV0byBDTE9DS19ET01BSU4="
@@ -62,8 +62,9 @@ set_global_assignment -entity "nios_irq_mapper" -library "nios" -name IP_COMPONE
 set_global_assignment -entity "nios_irq_mapper" -library "nios" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
 set_global_assignment -entity "nios_irq_mapper" -library "nios" -name IP_COMPONENT_VERSION "MjQuMQ=="
 set_global_assignment -entity "nios_irq_mapper" -library "nios" -name IP_COMPONENT_DESCRIPTION "Q29udmVydHMgaW5kaXZpZHVhbCBpbnRlcnJ1cHQgd2lyZXMgdG8gYSBidXMuIEJ5IGRlZmF1bHQsIHRoZSBpbnRlcnJ1cHQgc2VuZGVyIGNvbm5lY3RlZCB0byB0aGUgcmVjZWl2ZXIwIGludGVyZmFjZSBvZiB0aGUgSVJRIG1hcHBlciBpcyB0aGUgaGlnaGVzdCBwcmlvcml0eSB3aXRoIHNlcXVlbnRpYWwgcmVjZWl2ZXJzIGJlaWluZyBzdWNjZXNzaXZlbHkgbG93ZXIgcHJpb3JpdHku"
-set_global_assignment -entity "nios_irq_mapper" -library "nios" -name IP_COMPONENT_PARAMETER "TlVNX1JDVlJT::MA==::TnVtYmVyIG9mIHJlY2VpdmVycw=="
+set_global_assignment -entity "nios_irq_mapper" -library "nios" -name IP_COMPONENT_PARAMETER "TlVNX1JDVlJT::MQ==::TnVtYmVyIG9mIHJlY2VpdmVycw=="
 set_global_assignment -entity "nios_irq_mapper" -library "nios" -name IP_COMPONENT_PARAMETER "U0VOREVSX0lSUV9XSURUSA==::MTY=::U2VuZGVyIGludGVycnVwdCB3aWR0aA=="
+set_global_assignment -entity "nios_irq_mapper" -library "nios" -name IP_COMPONENT_PARAMETER "SVJRX01BUA==::MDow::SVJRIG1hcA=="
 set_global_assignment -entity "nios_irq_mapper" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0VfRkFNSUxZ::Q3ljbG9uZSBW::QXV0byBERVZJQ0VfRkFNSUxZ"
 set_global_assignment -entity "nios_mm_interconnect_0" -library "nios" -name IP_COMPONENT_NAME "bmlvc19tbV9pbnRlcmNvbm5lY3RfMA=="
 set_global_assignment -entity "nios_mm_interconnect_0" -library "nios" -name IP_COMPONENT_DISPLAY_NAME "TU0gSW50ZXJjb25uZWN0"
@@ -73,7 +74,7 @@ set_global_assignment -entity "nios_mm_interconnect_0" -library "nios" -name IP_
 set_global_assignment -entity "nios_mm_interconnect_0" -library "nios" -name IP_COMPONENT_VERSION "MjQuMQ=="
 set_global_assignment -entity "nios_mm_interconnect_0" -library "nios" -name IP_COMPONENT_DESCRIPTION "TU0gSW50ZXJjb25uZWN0"
 set_global_assignment -entity "nios_mm_interconnect_0" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0VfRkFNSUxZ::Q3ljbG9uZSBW::QXV0byBERVZJQ0VfRkFNSUxZ"
-set_global_assignment -entity "nios_mm_interconnect_0" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0U=::NUNFQkEyRjE3QTc=::QXV0byBERVZJQ0U="
+set_global_assignment -entity "nios_mm_interconnect_0" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0U=::NUNTRUJBNlUyM0k3::QXV0byBERVZJQ0U="
 set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter" -library "nios" -name IP_COMPONENT_NAME "bmlvc19tbV9pbnRlcmNvbm5lY3RfMF9hdmFsb25fc3RfYWRhcHRlcg=="
 set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter" -library "nios" -name IP_COMPONENT_DISPLAY_NAME "QXZhbG9uLVNUIEFkYXB0ZXI="
 set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter" -library "nios" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
@@ -102,7 +103,7 @@ set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter" -librar
 set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter" -library "nios" -name IP_COMPONENT_PARAMETER "b3V0VXNlUmVhZHk=::MQ==::U2luayBVc2VzIFJlYWR5IFBvcnQ="
 set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter" -library "nios" -name IP_COMPONENT_PARAMETER "b3V0UmVhZHlMYXRlbmN5::MA==::U2luayBSZWFkeSBMYXRlbmN5"
 set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0VfRkFNSUxZ::Q3ljbG9uZSBW::QXV0byBERVZJQ0VfRkFNSUxZ"
-set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0U=::NUNFQkEyRjE3QTc=::QXV0byBERVZJQ0U="
+set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0U=::NUNTRUJBNlUyM0k3::QXV0byBERVZJQ0U="
 set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter_error_adapter_0" -library "nios" -name IP_COMPONENT_NAME "bmlvc19tbV9pbnRlcmNvbm5lY3RfMF9hdmFsb25fc3RfYWRhcHRlcl9lcnJvcl9hZGFwdGVyXzA="
 set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter_error_adapter_0" -library "nios" -name IP_COMPONENT_DISPLAY_NAME "QXZhbG9uLVNUIEVycm9yIEFkYXB0ZXI="
 set_global_assignment -entity "nios_mm_interconnect_0_avalon_st_adapter_error_adapter_0" -library "nios" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
@@ -377,7 +378,7 @@ set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -n
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_VERSION "MjQuMQ=="
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_DESCRIPTION "Um91dGVzIGNvbW1hbmQgcGFja2V0cyBmcm9tIHRoZSBtYXN0ZXIgdG8gdGhlIHNsYXZlIGFuZCByZXNwb25zZSBwYWNrZXRzIGZyb20gdGhlIHNsYXZlIHRvIHRoZSBtYXN0ZXIu"
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "REVTVElOQVRJT05fSUQ=::MywwLDEsNCwy::RGVzdGluYXRpb24gSUQ="
-set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "Q0hBTk5FTF9JRA==::MDEwMDAsMDAwMTAsMTAwMDAsMDAxMDAsMDAwMDE=::QmluYXJ5IENoYW5uZWwgU3RyaW5n"
+set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "Q0hBTk5FTF9JRA==::MDAxMDAsMDAwMTAsMTAwMDAsMDEwMDAsMDAwMDE=::QmluYXJ5IENoYW5uZWwgU3RyaW5n"
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "VFlQRV9PRl9UUkFOU0FDVElPTg==::Ym90aCxib3RoLGJvdGgsYm90aCxib3Ro::VHlwZSBvZiBUcmFuc2FjdGlvbg=="
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "U1RBUlRfQUREUkVTUw==::MHgwLDB4MjAwMDAsMHgzMDAwMCwweDMwMDQwLDB4MzAwNTA=::U3RhcnQgYWRkcmVzc2VzIChpbmNsdXNpdmUp"
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "RU5EX0FERFJFU1M=::MHgyMDAwMCwweDMwMDAwLDB4MzAwNDAsMHgzMDA1MCwweDMwMDU4::RW5kIGFkZHJlc3NlcyAoZXhjbHVzaXZlKQ=="
@@ -394,9 +395,9 @@ set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -n
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "UEtUX1RSQU5TX1JFQUQ=::NzE=::UGFja2V0IHJlYWQgdHJhbnNhY3Rpb24gZmllbGQgaW5kZXg="
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "U1RfREFUQV9X::MTA2::U3RyZWFtaW5nIGRhdGEgd2lkdGg="
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "U1RfQ0hBTk5FTF9X::NQ==::U3RyZWFtaW5nIGNoYW5uZWwgd2lkdGg="
-set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "U0xBVkVTX0lORk8=::MzowMTAwMDoweDA6MHgyMDAwMDpib3RoOjE6MDowOjEsMDowMDAxMDoweDIwMDAwOjB4MzAwMDA6Ym90aDoxOjA6MDoxLDE6MTAwMDA6MHgzMDAwMDoweDMwMDQwOmJvdGg6MTowOjA6MSw0OjAwMTAwOjB4MzAwNDA6MHgzMDA1MDpib3RoOjE6MDowOjEsMjowMDAwMToweDMwMDUwOjB4MzAwNTg6Ym90aDoxOjA6MDox::U0xBVkVTX0lORk8="
+set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "U0xBVkVTX0lORk8=::MzowMDEwMDoweDA6MHgyMDAwMDpib3RoOjE6MDowOjEsMDowMDAxMDoweDIwMDAwOjB4MzAwMDA6Ym90aDoxOjA6MDoxLDE6MTAwMDA6MHgzMDAwMDoweDMwMDQwOmJvdGg6MTowOjA6MSw0OjAxMDAwOjB4MzAwNDA6MHgzMDA1MDpib3RoOjE6MDowOjEsMjowMDAwMToweDMwMDUwOjB4MzAwNTg6Ym90aDoxOjA6MDox::U0xBVkVTX0lORk8="
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "REVDT0RFUl9UWVBF::MA==::RGVjb2RlciB0eXBl"
-set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "REVGQVVMVF9DSEFOTkVM::Mw==::RGVmYXVsdCBjaGFubmVs"
+set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "REVGQVVMVF9DSEFOTkVM::Mg==::RGVmYXVsdCBjaGFubmVs"
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "REVGQVVMVF9XUl9DSEFOTkVM::LTE=::RGVmYXVsdCB3ciBjaGFubmVs"
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "REVGQVVMVF9SRF9DSEFOTkVM::LTE=::RGVmYXVsdCByZCBjaGFubmVs"
 set_global_assignment -entity "nios_mm_interconnect_0_router" -library "nios" -name IP_COMPONENT_PARAMETER "REVGQVVMVF9ERVNUSUQ=::Mw==::RGVmYXVsdCBkZXN0aW5hdGlvbiBJRA=="
@@ -703,11 +704,11 @@ set_global_assignment -entity "nios_intel_niosv_m_0" -library "nios" -name IP_CO
 set_global_assignment -entity "nios_intel_niosv_m_0" -library "nios" -name IP_COMPONENT_PARAMETER "ZW5hYmxlQXZhbG9uSW50ZXJmYWNl::ZmFsc2U=::RW5hYmxlIEF2YWxvbiBJbnRlcmZhY2U="
 set_global_assignment -entity "nios_intel_niosv_m_0" -library "nios" -name IP_COMPONENT_PARAMETER "aGFydElk::MA==::bWhhcnRpZCBDU1IgdmFsdWU="
 set_global_assignment -entity "nios_intel_niosv_m_0" -library "nios" -name IP_COMPONENT_PARAMETER "ZW5hYmxlRUNDTGl0ZQ==::ZmFsc2U=::RW5hYmxlIEVycm9yIERldGVjdGlvbiAmIEVDQyBTdGF0dXMgUmVwb3J0aW5n"
-set_global_assignment -entity "nios_intel_niosv_m_0" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0U=::NUNFQkEyRjE3QTc=::QXV0byBERVZJQ0U="
+set_global_assignment -entity "nios_intel_niosv_m_0" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0U=::NUNTRUJBNlUyM0k3::QXV0byBERVZJQ0U="
 set_global_assignment -entity "nios_intel_niosv_m_0" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0VfU1BFRURHUkFERQ==::Nw==::QXV0byBERVZJQ0VfU1BFRURHUkFERQ=="
 set_global_assignment -entity "nios_intel_niosv_m_0" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19DTEtfQ0xPQ0tfRE9NQUlO::MQ==::QXV0byBDTE9DS19ET01BSU4="
 set_global_assignment -entity "nios_intel_niosv_m_0" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19DTEtfUkVTRVRfRE9NQUlO::MQ==::QXV0byBSRVNFVF9ET01BSU4="
-set_global_assignment -entity "nios_intel_niosv_m_0" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19QTEFURk9STV9JUlFfUlhfSU5URVJSVVBUU19VU0VE::MA==::QXV0byBJTlRFUlJVUFRTX1VTRUQ="
+set_global_assignment -entity "nios_intel_niosv_m_0" -library "nios" -name IP_COMPONENT_PARAMETER "QVVUT19QTEFURk9STV9JUlFfUlhfSU5URVJSVVBUU19VU0VE::MQ==::QXV0byBJTlRFUlJVUFRTX1VTRUQ="
 set_global_assignment -entity "nios_intel_niosv_m_0_irq_mapper" -library "nios" -name IP_COMPONENT_NAME "bmlvc19pbnRlbF9uaW9zdl9tXzBfaXJxX21hcHBlcg=="
 set_global_assignment -entity "nios_intel_niosv_m_0_irq_mapper" -library "nios" -name IP_COMPONENT_DISPLAY_NAME "TWVybGluIElSUSBNYXBwZXI="
 set_global_assignment -entity "nios_intel_niosv_m_0_irq_mapper" -library "nios" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
@@ -795,6 +796,8 @@ set_global_assignment -entity "niosv_reset_controller" -library "nios" -name IP_
 set_global_assignment -entity "niosv_reset_controller" -library "nios" -name IP_COMPONENT_PARAMETER "QURBUFRfUkVTRVRfUkVRVUVTVA==::MA==::T25seSBhZGFwdCBvbmx5IHJlc2V0IHJlcXVlc3Q="
 
 set_global_assignment -library "nios" -name VHDL_FILE [file join $::quartus(qip_path) "nios.vhd"]
+set_global_assignment -library "nios" -name VHDL_FILE [file join $::quartus(qip_path) "nios_rst_controller.vhd"]
+set_global_assignment -library "nios" -name VHDL_FILE [file join $::quartus(qip_path) "nios_rst_controller_001.vhd"]
 set_global_assignment -library "nios" -name VERILOG_FILE [file join $::quartus(qip_path) "submodules/altera_reset_controller.v"]
 set_global_assignment -library "nios" -name VERILOG_FILE [file join $::quartus(qip_path) "submodules/altera_reset_synchronizer.v"]
 set_global_assignment -library "nios" -name SDC_FILE [file join $::quartus(qip_path) "submodules/altera_reset_controller.sdc"]

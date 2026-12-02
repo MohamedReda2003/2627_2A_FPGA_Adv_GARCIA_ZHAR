@@ -44,7 +44,7 @@
 
 module nios_mm_interconnect_0_router_default_decode
   #(
-     parameter DEFAULT_CHANNEL = 3,
+     parameter DEFAULT_CHANNEL = 2,
                DEFAULT_WR_CHANNEL = -1,
                DEFAULT_RD_CHANNEL = -1,
                DEFAULT_DESTID = 3 
@@ -194,7 +194,7 @@ module nios_mm_interconnect_0_router
 
     // ( 0x0 .. 0x20000 )
     if ( {address[RG:PAD0],{PAD0{1'b0}}} == 18'h0   ) begin
-            src_channel = 5'b01000;
+            src_channel = 5'b00100;
             src_data[PKT_DEST_ID_H:PKT_DEST_ID_L] = 3;
     end
 
@@ -212,7 +212,7 @@ module nios_mm_interconnect_0_router
 
     // ( 0x30040 .. 0x30050 )
     if ( {address[RG:PAD3],{PAD3{1'b0}}} == 18'h30040   ) begin
-            src_channel = 5'b00100;
+            src_channel = 5'b01000;
             src_data[PKT_DEST_ID_H:PKT_DEST_ID_L] = 4;
     end
 

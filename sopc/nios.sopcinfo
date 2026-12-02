@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <EnsembleReport name="nios" kind="nios" version="1.0" fabric="QSYS">
  <!-- Format version 24.1 1077 (Future versions may contain additional information.) -->
- <!-- 2026.11.30.09:25:32 -->
+ <!-- 2026.12.02.16:12:44 -->
  <!-- A collection of modules and connections -->
  <parameter name="AUTO_GENERATION_ID">
   <type>java.lang.Integer</type>
-  <value>1796027132</value>
+  <value>1796224364</value>
   <derived>false</derived>
   <enabled>true</enabled>
   <visible>false</visible>
@@ -32,7 +32,7 @@
  </parameter>
  <parameter name="AUTO_DEVICE">
   <type>java.lang.String</type>
-  <value>5CEBA2F17A7</value>
+  <value>5CSEBA6U23I7</value>
   <derived>false</derived>
   <enabled>true</enabled>
   <visible>false</visible>
@@ -332,9 +332,9 @@ parameters are a RESULT of the module parameters. -->
    </port>
    <clockDomainMember>
     <isBridge>false</isBridge>
-    <moduleName>pio_0</moduleName>
+    <moduleName>intel_niosv_m_0</moduleName>
     <slaveName>clk</slaveName>
-    <name>pio_0.clk</name>
+    <name>intel_niosv_m_0.clk</name>
    </clockDomainMember>
    <clockDomainMember>
     <isBridge>false</isBridge>
@@ -344,9 +344,9 @@ parameters are a RESULT of the module parameters. -->
    </clockDomainMember>
    <clockDomainMember>
     <isBridge>false</isBridge>
-    <moduleName>intel_niosv_m_0</moduleName>
+    <moduleName>pio_0</moduleName>
     <slaveName>clk</slaveName>
-    <name>intel_niosv_m_0.clk</name>
+    <name>pio_0.clk</name>
    </clockDomainMember>
    <clockDomainMember>
     <isBridge>false</isBridge>
@@ -685,7 +685,7 @@ the requested settings for a module instance. -->
   </parameter>
   <parameter name="AUTO_DEVICE">
    <type>java.lang.String</type>
-   <value>5CEBA2F17A7</value>
+   <value>5CSEBA6U23I7</value>
    <derived>false</derived>
    <enabled>true</enabled>
    <visible>false</visible>
@@ -723,7 +723,7 @@ the requested settings for a module instance. -->
   </parameter>
   <parameter name="AUTO_PLATFORM_IRQ_RX_INTERRUPTS_USED">
    <type>java.math.BigInteger</type>
-   <value>0</value>
+   <value>1</value>
    <derived>false</derived>
    <enabled>true</enabled>
    <visible>false</visible>
@@ -913,6 +913,13 @@ parameters are a RESULT of the module parameters. -->
     <width>16</width>
     <role>irq</role>
    </port>
+   <interrupt>
+    <isBridge>false</isBridge>
+    <moduleName>jtag_uart_0</moduleName>
+    <slaveName>irq</slaveName>
+    <name>jtag_uart_0.irq</name>
+    <interruptNumber>0</interruptNumber>
+   </interrupt>
   </interface>
   <interface name="ndm_reset_in" kind="reset_sink" version="24.1">
    <!-- The connection points exposed by a module instance for the
@@ -1784,19 +1791,19 @@ parameters are a RESULT of the module parameters. -->
    </memoryBlock>
    <memoryBlock>
     <isBridge>false</isBridge>
-    <moduleName>pio_0</moduleName>
-    <slaveName>s1</slaveName>
-    <name>pio_0.s1</name>
-    <baseAddress>196672</baseAddress>
-    <span>16</span>
-   </memoryBlock>
-   <memoryBlock>
-    <isBridge>false</isBridge>
     <moduleName>onchip_memory2_0</moduleName>
     <slaveName>s1</slaveName>
     <name>onchip_memory2_0.s1</name>
     <baseAddress>0</baseAddress>
     <span>131072</span>
+   </memoryBlock>
+   <memoryBlock>
+    <isBridge>false</isBridge>
+    <moduleName>pio_0</moduleName>
+    <slaveName>s1</slaveName>
+    <name>pio_0.s1</name>
+    <baseAddress>196672</baseAddress>
+    <span>16</span>
    </memoryBlock>
    <memoryBlock>
     <isBridge>false</isBridge>
@@ -4794,57 +4801,6 @@ parameters are a RESULT of the module parameters. -->
   <endConnectionPoint>dm_agent</endConnectionPoint>
  </connection>
  <connection
-   name="intel_niosv_m_0.data_manager/pio_0.s1"
-   kind="avalon"
-   version="24.1"
-   start="intel_niosv_m_0.data_manager"
-   end="pio_0.s1">
-  <parameter name="arbitrationPriority">
-   <type>int</type>
-   <value>1</value>
-   <derived>false</derived>
-   <enabled>true</enabled>
-   <visible>true</visible>
-   <valid>true</valid>
-  </parameter>
-  <parameter name="baseAddress">
-   <type>java.math.BigInteger</type>
-   <value>0x00030040</value>
-   <derived>false</derived>
-   <enabled>true</enabled>
-   <visible>true</visible>
-   <valid>true</valid>
-  </parameter>
-  <parameter name="defaultConnection">
-   <type>boolean</type>
-   <value>false</value>
-   <derived>false</derived>
-   <enabled>true</enabled>
-   <visible>true</visible>
-   <valid>true</valid>
-  </parameter>
-  <parameter name="deviceFamily">
-   <type>java.lang.String</type>
-   <value>UNKNOWN</value>
-   <derived>false</derived>
-   <enabled>true</enabled>
-   <visible>true</visible>
-   <valid>true</valid>
-  </parameter>
-  <parameter name="generateLegacySim">
-   <type>boolean</type>
-   <value>false</value>
-   <derived>false</derived>
-   <enabled>true</enabled>
-   <visible>true</visible>
-   <valid>true</valid>
-  </parameter>
-  <startModule>intel_niosv_m_0</startModule>
-  <startConnectionPoint>data_manager</startConnectionPoint>
-  <endModule>pio_0</endModule>
-  <endConnectionPoint>s1</endConnectionPoint>
- </connection>
- <connection
    name="intel_niosv_m_0.data_manager/onchip_memory2_0.s1"
    kind="avalon"
    version="24.1"
@@ -4893,6 +4849,57 @@ parameters are a RESULT of the module parameters. -->
   <startModule>intel_niosv_m_0</startModule>
   <startConnectionPoint>data_manager</startConnectionPoint>
   <endModule>onchip_memory2_0</endModule>
+  <endConnectionPoint>s1</endConnectionPoint>
+ </connection>
+ <connection
+   name="intel_niosv_m_0.data_manager/pio_0.s1"
+   kind="avalon"
+   version="24.1"
+   start="intel_niosv_m_0.data_manager"
+   end="pio_0.s1">
+  <parameter name="arbitrationPriority">
+   <type>int</type>
+   <value>1</value>
+   <derived>false</derived>
+   <enabled>true</enabled>
+   <visible>true</visible>
+   <valid>true</valid>
+  </parameter>
+  <parameter name="baseAddress">
+   <type>java.math.BigInteger</type>
+   <value>0x00030040</value>
+   <derived>false</derived>
+   <enabled>true</enabled>
+   <visible>true</visible>
+   <valid>true</valid>
+  </parameter>
+  <parameter name="defaultConnection">
+   <type>boolean</type>
+   <value>false</value>
+   <derived>false</derived>
+   <enabled>true</enabled>
+   <visible>true</visible>
+   <valid>true</valid>
+  </parameter>
+  <parameter name="deviceFamily">
+   <type>java.lang.String</type>
+   <value>UNKNOWN</value>
+   <derived>false</derived>
+   <enabled>true</enabled>
+   <visible>true</visible>
+   <valid>true</valid>
+  </parameter>
+  <parameter name="generateLegacySim">
+   <type>boolean</type>
+   <value>false</value>
+   <derived>false</derived>
+   <enabled>true</enabled>
+   <visible>true</visible>
+   <valid>true</valid>
+  </parameter>
+  <startModule>intel_niosv_m_0</startModule>
+  <startConnectionPoint>data_manager</startConnectionPoint>
+  <endModule>pio_0</endModule>
   <endConnectionPoint>s1</endConnectionPoint>
  </connection>
  <connection
@@ -5049,11 +5056,11 @@ parameters are a RESULT of the module parameters. -->
   <endConnectionPoint>s1</endConnectionPoint>
  </connection>
  <connection
-   name="clk_0.clk/pio_0.clk"
+   name="clk_0.clk/intel_niosv_m_0.clk"
    kind="clock"
    version="24.1"
    start="clk_0.clk"
-   end="pio_0.clk">
+   end="intel_niosv_m_0.clk">
   <parameter name="deviceFamily">
    <type>java.lang.String</type>
    <value>UNKNOWN</value>
@@ -5072,7 +5079,7 @@ parameters are a RESULT of the module parameters. -->
   </parameter>
   <startModule>clk_0</startModule>
   <startConnectionPoint>clk</startConnectionPoint>
-  <endModule>pio_0</endModule>
+  <endModule>intel_niosv_m_0</endModule>
   <endConnectionPoint>clk</endConnectionPoint>
  </connection>
  <connection
@@ -5103,11 +5110,11 @@ parameters are a RESULT of the module parameters. -->
   <endConnectionPoint>clk</endConnectionPoint>
  </connection>
  <connection
-   name="clk_0.clk/intel_niosv_m_0.clk"
+   name="clk_0.clk/pio_0.clk"
    kind="clock"
    version="24.1"
    start="clk_0.clk"
-   end="intel_niosv_m_0.clk">
+   end="pio_0.clk">
   <parameter name="deviceFamily">
    <type>java.lang.String</type>
    <value>UNKNOWN</value>
@@ -5126,7 +5133,7 @@ parameters are a RESULT of the module parameters. -->
   </parameter>
   <startModule>clk_0</startModule>
   <startConnectionPoint>clk</startConnectionPoint>
-  <endModule>intel_niosv_m_0</endModule>
+  <endModule>pio_0</endModule>
   <endConnectionPoint>clk</endConnectionPoint>
  </connection>
  <connection
@@ -5155,6 +5162,41 @@ parameters are a RESULT of the module parameters. -->
   <startConnectionPoint>clk</startConnectionPoint>
   <endModule>onchip_memory2_0</endModule>
   <endConnectionPoint>clk1</endConnectionPoint>
+ </connection>
+ <connection
+   name="intel_niosv_m_0.platform_irq_rx/jtag_uart_0.irq"
+   kind="interrupt"
+   version="24.1"
+   start="intel_niosv_m_0.platform_irq_rx"
+   end="jtag_uart_0.irq">
+  <parameter name="irqNumber">
+   <type>int</type>
+   <value>0</value>
+   <derived>false</derived>
+   <enabled>true</enabled>
+   <visible>true</visible>
+   <valid>true</valid>
+  </parameter>
+  <parameter name="deviceFamily">
+   <type>java.lang.String</type>
+   <value>UNKNOWN</value>
+   <derived>false</derived>
+   <enabled>true</enabled>
+   <visible>true</visible>
+   <valid>true</valid>
+  </parameter>
+  <parameter name="generateLegacySim">
+   <type>boolean</type>
+   <value>false</value>
+   <derived>false</derived>
+   <enabled>true</enabled>
+   <visible>true</visible>
+   <valid>true</valid>
+  </parameter>
+  <startModule>intel_niosv_m_0</startModule>
+  <startConnectionPoint>platform_irq_rx</startConnectionPoint>
+  <endModule>jtag_uart_0</endModule>
+  <endConnectionPoint>irq</endConnectionPoint>
  </connection>
  <connection
    name="clk_0.clk_reset/intel_niosv_m_0.ndm_reset_in"
@@ -5290,33 +5332,6 @@ parameters are a RESULT of the module parameters. -->
   <startConnectionPoint>clk_reset</startConnectionPoint>
   <endModule>onchip_memory2_0</endModule>
   <endConnectionPoint>reset1</endConnectionPoint>
- </connection>
- <connection
-   name="intel_niosv_m_0.dbg_reset_out/intel_niosv_m_0.ndm_reset_in"
-   kind="reset"
-   version="24.1"
-   start="intel_niosv_m_0.dbg_reset_out"
-   end="intel_niosv_m_0.ndm_reset_in">
-  <parameter name="deviceFamily">
-   <type>java.lang.String</type>
-   <value>UNKNOWN</value>
-   <derived>false</derived>
-   <enabled>true</enabled>
-   <visible>true</visible>
-   <valid>true</valid>
-  </parameter>
-  <parameter name="generateLegacySim">
-   <type>boolean</type>
-   <value>false</value>
-   <derived>false</derived>
-   <enabled>true</enabled>
-   <visible>true</visible>
-   <valid>true</valid>
-  </parameter>
-  <startModule>intel_niosv_m_0</startModule>
-  <startConnectionPoint>dbg_reset_out</startConnectionPoint>
-  <endModule>intel_niosv_m_0</endModule>
-  <endConnectionPoint>ndm_reset_in</endConnectionPoint>
  </connection>
  <connection
    name="intel_niosv_m_0.dbg_reset_out/intel_niosv_m_0.reset"
@@ -5579,7 +5594,15 @@ parameters are a RESULT of the module parameters. -->
   <version>24.1</version>
  </plugin>
  <plugin>
-  <instanceCount>10</instanceCount>
+  <instanceCount>1</instanceCount>
+  <name>interrupt</name>
+  <type>com.altera.entityinterfaces.IElementClass</type>
+  <subtype>com.altera.entityinterfaces.IConnection</subtype>
+  <displayName>Interrupt Connection</displayName>
+  <version>24.1</version>
+ </plugin>
+ <plugin>
+  <instanceCount>9</instanceCount>
   <name>reset</name>
   <type>com.altera.entityinterfaces.IElementClass</type>
   <subtype>com.altera.entityinterfaces.IConnection</subtype>
