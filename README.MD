@@ -157,7 +157,7 @@ Error (293001): Quartus Prime Full Compilation was unsuccessful. 1 error, 0 warn
 
 **Conséquence.** Impossible de flasher la carte pour la suite du TP : le code C du chenillard et celui de l'écran magique ont été écrits et compilés (côté Nios V, la cross-compilation RISC-V depuis RiscFree ne dépend pas de la licence Quartus), mais **la dernière étape de synthèse du FPGA n'a pas pu être relancée** après les modifications du top-level VHDL.
 
-**Solution documentée mais non testée faute de temps.** Le sujet du TP renvoie vers un tutoriel de création de licence : <https://github.com/lfiack/ENSEA_2A_FPGA_Public/blob/main/majeure/3-tp/get_licence.md>. La procédure consiste à générer une licence gratuite pour le FPGA Cyclone V depuis le portail Intel FPGA Self Service Licensing Center, puis à l'importer dans Quartus (*Tools → License Setup*). Cette étape reste à réaliser pour pouvoir terminer le TP.
+**Solution documentée mais non testée faute de temps.** Le sujet du TP renvoie vers un tutoriel de création de licence : <https://github.com/lfiack/ENSEA_2A_FPGA_Public/blob/main/majeure/3-tp/get_licence.md>. La procédure consiste à générer une licence gratuite pour le FPGA Cyclone V depuis le portail Intel FPGA Self Service Licensing Center, puis à l'importer dans Quartus (*Tools → License Setup*). Nous avons essayé mais ni nos poste ni un des postes de la salle de TP n'a reconnu ou accepté sa license.
 
 ---
 
